@@ -1,0 +1,18 @@
+2025-08-16T09:29:42.297+05:30  INFO 1334 --- [vocab-mcp-server] [main] c.e.v.VocabMcpServerApplication          : Starting VocabMcpServerApplication v0.0.1-SNAPSHOT using Java 17.0.14 with PID 1334 (/Users/abipriya/Documents/vocab-mcp-server/target/vocab-mcp-server-0.0.1-SNAPSHOT.jar started by abipriya in /Users/abipriya/Documents/vocab-mcp-client)
+2025-08-16T09:29:42.297+05:30  INFO 1334 --- [vocab-mcp-server] [main] c.e.v.VocabMcpServerApplication          : No active profile set, falling back to 1 default profile: "default"
+2025-08-16T09:29:42.616+05:30  INFO 1334 --- [vocab-mcp-server] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-16T09:29:42.617+05:30  INFO 1334 --- [vocab-mcp-server] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 2
+2025-08-16T09:29:42.617+05:30  INFO 1334 --- [vocab-mcp-server] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-16T09:29:42.617+05:30  INFO 1334 --- [vocab-mcp-server] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-16T09:29:42.617+05:30  INFO 1334 --- [vocab-mcp-server] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-16T09:29:42.668+05:30  INFO 1334 --- [vocab-mcp-server] [pool-2-thread-1] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2024-11-05, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null], Info: Implementation[name=spring-ai-mcp-client - Vocab server, version=1.0.0]
+2025-08-16T09:29:42.691+05:30  INFO 1334 --- [vocab-mcp-server] [main] c.e.v.VocabMcpServerApplication          : Started VocabMcpServerApplication in 0.544 seconds (process running for 0.72)
+2025-08-16T09:34:56.711+05:30  INFO 1535 --- [vocab-mcp-server] [main] c.e.v.VocabMcpServerApplication          : Starting VocabMcpServerApplication v0.0.1-SNAPSHOT using Java 17.0.14 with PID 1535 (/Users/abipriya/Documents/vocab-mcp-server/target/vocab-mcp-server-0.0.1-SNAPSHOT.jar started by abipriya in /Users/abipriya/Documents/vocab-mcp-client)
+2025-08-16T09:34:56.712+05:30  INFO 1535 --- [vocab-mcp-server] [main] c.e.v.VocabMcpServerApplication          : No active profile set, falling back to 1 default profile: "default"
+2025-08-16T09:34:57.036+05:30  INFO 1535 --- [vocab-mcp-server] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-16T09:34:57.036+05:30  INFO 1535 --- [vocab-mcp-server] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 2
+2025-08-16T09:34:57.037+05:30  INFO 1535 --- [vocab-mcp-server] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-16T09:34:57.037+05:30  INFO 1535 --- [vocab-mcp-server] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-16T09:34:57.037+05:30  INFO 1535 --- [vocab-mcp-server] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-16T09:34:57.086+05:30  INFO 1535 --- [vocab-mcp-server] [pool-2-thread-1] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2024-11-05, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null], Info: Implementation[name=spring-ai-mcp-client - Vocab server, version=1.0.0]
+2025-08-16T09:34:57.107+05:30  INFO 1535 --- [vocab-mcp-server] [main] c.e.v.VocabMcpServerApplication          : Started VocabMcpServerApplication in 0.554 seconds (process running for 0.719)
